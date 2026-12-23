@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.2",
-    "notes":  "HYPERFRAME 1.0.2: desinstalar desfaz o que o app aplicou, avisos de atualizacao em portugues e correcoes.",
-    "pub_date":  "2026-11-17T08:20:01Z",
+    "version":  "1.1.0",
+    "notes":  "HYPERFRAME 1.1.0: visual novo em todas as telas, painel com o seu PC em tempo real, overlay por cima do jogo, velocímetro novo e correções. Seus ajustes e a licença continuam.",
+    "pub_date":  "2026-12-23T22:08:58Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRGRCZEN4UGR4WW1QaXBCZkhVU3JUNEw3c1RFak1Scks5VmVjUHlFZnp1TEI0RXJkZ29zTmEzNnFid0k2TmxQanNqTnRCQ3hNb0NVbnNSYlNNZmJjSEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTAzNjAxCWZpbGU6SFlQRVJGUkFNRV8xLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIKYWF4ZU0xMWJYQjY4S1FNcEVONUxOa0pjRDZYVFQ2K29qemJuZDJ4cXArOXBpUjRxamNZMlkwdGFXakF4aFE0cG9iVHpPZDNwQzBxalVHT2dwTTR4QlE9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRFN1ZldNb2lqSVUzakhZQS9FUE1vNVNUeElsVnpHTEN0QVp1VWhnZ280b1g4eDB2cUpuQlYyYmRtZU1FR2RVYlpOcHMvWk9FQlZZUUxveTV6d1lyU3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYzNzM4CWZpbGU6SFlQRVJGUkFNRV8xLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAKWWJIZjE4M0NJRFhJVkx4Mm5ybHZjSlIvbUJjRlI2SzI0TFhxNUk0M2YrQVhsTVN6bGtVRmNKZTZOMW5uZ3R2d1dUSENQZ3NaYldxYm1VZUJsRU12Q0E9PQo=",
                                              "url":  "https://github.com/KstroXxX/HYPERFRAME-releases/raw/main/HYPERFRAME-setup.exe"
                                          }
                   }
