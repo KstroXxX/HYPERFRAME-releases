@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.1",
-    "notes":  "Tema novo Liquid Glass, teste de velocidade refeito com quatro conexões e o servidor mais perto, e logo e nome na cor do tema.",
-    "pub_date":  "2026-12-24T06:26:30Z",
+    "version":  "1.1.2",
+    "notes":  "O aviso de versão nova agora aparece ao abrir o app e fica em todas as telas até você atualizar.",
+    "pub_date":  "2026-12-24T07:18:26Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRGJ4WlhqVUZLdXlyNm5YWlh4K1g3OEROVS9HSzR1aVdlUjhGSUFObVNCRkljb0czZ3pFVDIrY09WNHF3cG1KNE0weGRUVitjRTdhanJZcUFjeVJYWEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkzNTkwCWZpbGU6SFlQRVJGUkFNRV8xLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjEKYXF0b2hQc2IwZFJSWmVZUDNlMTloWFEwVFp0SjA0L1BKbjAyRWxlLzFHVmR2THR3WVd5NlN4WGRseXA3alBEYWVQV2VNOE55eEJ4bVYyMDZNQlMzRHc9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRFRoQnFKT1lqZTlVNlMwQkZKcW5DYVc5R1NxOU5RU0o4aWVpcEduSGNndDB2S0ZGNzdvaDRUZUxSZFprY2x5cHFQVmlPTWl0dnBnOUxwZVozUTNwWGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk2NzA2CWZpbGU6SFlQRVJGUkFNRV8xLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjIKZ1JEQ3MyWmxIS1o0QlVnYjVoRnJGMGFORVArMGNqU3lUL284cDhXMlRIRmM2NHBkU1VQeTI3b0l1bDg0TjdNREtqKzlla3J5UmpINkRzVTNFVk8vREE9PQo=",
                                              "url":  "https://github.com/KstroXxX/HYPERFRAME-releases/raw/main/HYPERFRAME-setup.exe"
                                          }
                   }
