@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.4",
+    "version":  "1.1.5",
     "notes":  "Manutenção do aplicativo. Seus ajustes e a licença continuam.",
-    "pub_date":  "2026-12-24T15:09:13Z",
+    "pub_date":  "2026-12-24T18:51:50Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRGJUb2JhdFJNOUJ1WDJ5VWI5Q0J4dWVsTzcyc1l1bkZCVjAzVzdCTzM2OWtROC9GaitFRWUzcWJCQ1I1M3MzRytnSmtIMmhwVjhuRGZUYVUxRmd2YmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI0OTUzCWZpbGU6SFlQRVJGUkFNRV8xLjEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjQKdVpNL3BuL3FOc0NRUFhSRUFab0JyVFdwL013aTJvMEp6YjZPQlY4WEh4TnAxNWtROVV1UjJkalpDcUo1dE5zblJEYXpuRlA0U0kvdXV4cDU5Qk1CRHc9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRFJ3Yk9JYVJvWFgyU0R0dWtjLzNkYjFuMm9sTU5heWNRR21MY1Nxa01nUHh5RE41VWQ0QVRpT2Z5UE1CWXJlaDRwcnFxank4aTFFYmNYYWFoY3cyMXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM4MzEwCWZpbGU6SFlQRVJGUkFNRV8xLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjUKRVdLbENtUmlYVkpEcmFTMWZvcHh5WDFISFoxRkJJaWJObldOY2dzMDNPZU1Obm9jUEF2Nks5dGY0cThhUWVySDIzQThHTEZYbVdJSEdFR2dkK1ZxQUE9PQo=",
                                              "url":  "https://github.com/KstroXxX/HYPERFRAME-releases/raw/main/HYPERFRAME-setup.exe"
                                          }
                   }
