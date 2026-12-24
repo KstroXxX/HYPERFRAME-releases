@@ -1,11 +1,11 @@
 {
-  "version": "1.1.3",
-  "notes": "Instalador e desinstalador com telas novas, desinstalação sem sobras e licença mais protegida.",
-  "pub_date": "2026-12-24T08:32:44Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRFlTSTFRd1cwRktFR0RlS0RxM1QvZGNXU2lodmFQb3lnSVBhWGJoVUNKMGxhS09iRkFKNDB4c1Z2VjhBUXZRckxMcytod1VLVlJaSEYvWTBPYXl2dXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAxMTY0CWZpbGU6SFlQRVJGUkFNRV8xLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjMKbmRveElEMUgrb281YkZjV21QaDZ2Zjl6bGxwWk9mNFBOdjJqSjJiOUkwQW5IY1oxSlJ6VEJPcXYxT0lZNTQvSE9Jb3p3QUN0c05IUWJ6RlJHVnhZREE9PQo=",
-      "url": "https://github.com/KstroXxX/HYPERFRAME-releases/raw/main/HYPERFRAME-setup.exe"
-    }
-  }
+    "version":  "1.1.4",
+    "notes":  "Manutenção do aplicativo. Seus ajustes e a licença continuam.",
+    "pub_date":  "2026-12-24T15:09:13Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRGJUb2JhdFJNOUJ1WDJ5VWI5Q0J4dWVsTzcyc1l1bkZCVjAzVzdCTzM2OWtROC9GaitFRWUzcWJCQ1I1M3MzRytnSmtIMmhwVjhuRGZUYVUxRmd2YmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI0OTUzCWZpbGU6SFlQRVJGUkFNRV8xLjEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjQKdVpNL3BuL3FOc0NRUFhSRUFab0JyVFdwL013aTJvMEp6YjZPQlY4WEh4TnAxNWtROVV1UjJkalpDcUo1dE5zblJEYXpuRlA0U0kvdXV4cDU5Qk1CRHc9PQo=",
+                                             "url":  "https://github.com/KstroXxX/HYPERFRAME-releases/raw/main/HYPERFRAME-setup.exe"
+                                         }
+                  }
 }
