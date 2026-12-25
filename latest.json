@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.6",
-    "notes":  "Nova categoria Resolução \u0026 cores: troque resolução e hertz, crie resolução em placas NVIDIA e escolha a resolução de cada jogo. Em placas NVIDIA, as cores da tela agora ficam em qualquer jogo. O overlay não estica mais junto com a tela.",
-    "pub_date":  "2026-12-24T22:39:38Z",
+    "version":  "1.1.7",
+    "notes":  "Cores da tela pelo painel da NVIDIA, sua própria cor salva com nome, resolução do CS2 gravada no jogo e conferência de atraso ao jogar em janela.",
+    "pub_date":  "2026-12-25T09:31:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRGJZRWFLaStLZWNnTXNGWk9UZERkVXVJekZza2ZzWjc3WGRTWnBNd3NVNVlVS2VJdlV4dmRsN3ozK1dTWDhmRVVpMkJXNjExWXBCbHZpdVhNdmNZV2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUxOTc4CWZpbGU6SFlQRVJGUkFNRV8xLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjYKb1VJbEZkQWNaVmtZTXkyY29VbFI4Sk5HZG9zSGg3U0lWQXZTeHdxb3V3RFZnd294N1ViQXVON3pGd2c5SlFBVzhucnRzV2JZYjB6dmNlaEFDZUpFQWc9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRGZYaTY4eFAxYWhEWDloc2dRSVphc3pvMUxPK0NqSHpQSjI4V2FQNUd0MFRWK2FjOVNpY3hVZFhDVzl4czJERitZemhuRTVYMk4ycFA5UCtFMW83ZGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkxMDc1CWZpbGU6SFlQRVJGUkFNRV8xLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjcKZGkrMGswUmFJdUFUYkZrRFlXZW9sZGIydlJLeTdaZDFuampVaUtRWkZGOXExU2NaM2JJdC9iem04cUd3VDRBd0pBNTFrVXErcExwSWhMOTdITFBMQVE9PQo=",
                                              "url":  "https://github.com/KstroXxX/HYPERFRAME-releases/raw/main/HYPERFRAME-setup.exe"
                                          }
                   }
