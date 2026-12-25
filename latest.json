@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.7",
-    "notes":  "Cores da tela pelo painel da NVIDIA, sua própria cor salva com nome, resolução do CS2 gravada no jogo e conferência de atraso ao jogar em janela.",
-    "pub_date":  "2026-12-25T09:31:15Z",
+    "version":  "1.1.8",
+    "notes":  "Gravar uma sessão: o jogo aberto sempre aparece na lista, também em tela cheia em janela, e a gravação começa quando você volta para ele.",
+    "pub_date":  "2026-12-25T09:59:39Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRGZYaTY4eFAxYWhEWDloc2dRSVphc3pvMUxPK0NqSHpQSjI4V2FQNUd0MFRWK2FjOVNpY3hVZFhDVzl4czJERitZemhuRTVYMk4ycFA5UCtFMW83ZGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkxMDc1CWZpbGU6SFlQRVJGUkFNRV8xLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjcKZGkrMGswUmFJdUFUYkZrRFlXZW9sZGIydlJLeTdaZDFuampVaUtRWkZGOXExU2NaM2JJdC9iem04cUd3VDRBd0pBNTFrVXErcExwSWhMOTdITFBMQVE9PQo=",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSG5aTkZJaU5DRFRCM3BLNUtVNHpEZ3AvVzFrRVJDcDQ0MWRBM1lvYytuaWl3Rkl6VWxvWXUySnh4dk82a3B6Z3I4YlNmWHRBWm05cEFvS2RFL2M5WC9oSFV5ay9NdGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkyNzc4CWZpbGU6SFlQRVJGUkFNRV8xLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjgKNXJPc3JReXpTdnpQeDhsUExWY1hoZmUrTUNYVW9ibUdBWWlkOVhvUm8vSzJOS1RlU21HV3hNZHRLUCtIWWl5YjZnSXlWTTZIRGthMm15bW1JRisyREE9PQo=",
                                              "url":  "https://github.com/KstroXxX/HYPERFRAME-releases/raw/main/HYPERFRAME-setup.exe"
                                          }
                   }
